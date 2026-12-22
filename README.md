@@ -1,50 +1,38 @@
-# Cleaner
+<p align="center">
+  <img src="icon.png" width="96" height="96" alt="">
+</p>
 
-A junk cleaner for Windows 10 and 11. It finds temporary files, caches and old
-logs, shows what takes up disk space and removes only what you confirm.
+<h1 align="center">Cleaner</h1>
 
-## Download
+<p align="center">Free up disk space on Windows: temporary files, caches and old logs, removed safely.</p>
 
-**[Download the latest version](https://github.com/cosong/cleaner-releases/releases/latest)**
+<h2 align="center">
+  <a href="https://github.com/cosong/cleaner-releases/releases/download/v0.4.0/Cleaner_0.4.0_x64-setup.exe">⬇ Download Cleaner 0.4.0</a>
+</h2>
 
-On the release page, under **Assets**, pick one file:
+<p align="center">Windows 10 and 11 · 64-bit · 2.3 MB · free</p>
 
-- `Cleaner_<version>_x64-setup.exe`: the regular installer, recommended.
-- `Cleaner_<version>_x64_en-US.msi`: an MSI package, for managed installs.
+## How to install
 
-The installers are not code signed yet, so Windows SmartScreen may show
-"Windows protected your PC". Choose **More info**, then **Run anyway**.
+1. Run the downloaded file.
+2. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
+3. Follow the installer. No administrator rights are needed.
 
-## Updates
-
-Cleaner checks this repository for a newer version, downloads it in the
-background and shows **Restart to update** in the title bar. Updates are
-signed, and the app installs only the ones whose signature matches.
-
-What changed in each version is on the
-[Releases](https://github.com/cosong/cleaner-releases/releases) page and in the
-app under **About**.
+Cleaner updates itself: when a new version is out, it downloads it in the background and offers to restart.
 
 ## What it does
 
-- Cleans Windows temporary files, browser and app caches, developer caches,
-  old logs, the previous Windows installation and the Recycle Bin.
-- Shows every file before it is removed and asks for confirmation.
-- Never touches personal folders, and lets you exclude any file or folder.
+- Finds temporary files, browser and app caches, old logs and leftovers of Windows updates.
+- Shows everything before removing it and deletes only what you confirm.
+- Never touches your documents, photos and other personal folders.
 - Shows what takes up space on each drive.
-- Cleans on a schedule, even when the app is closed.
-- Turns programs that start with Windows off and on.
-- Comes in 12 languages.
+- Can clean automatically on a schedule.
+- Available in 12 languages.
 
-## Problems and ideas
+## Help
 
-Open an [issue](https://github.com/cosong/cleaner-releases/issues/new). In the
-app, **About → Copy problem report** copies the app and Windows versions and
-the recent errors, without any personal files; paste it into the issue.
+Something does not work? [Report a problem](https://github.com/cosong/cleaner-releases/issues/new). In the app, **About → Copy problem report** copies the details to paste there.
 
-## Support
+Cleaner is free. If it helps you, you can [support its development](https://ko-fi.com/tonyholiday).
 
-Cleaner is free. If it helps you, you can support its development at
-<https://ko-fi.com/tonyholiday>.
-
-This repository holds only the installers. The source code is not public.
+<sub>[All versions and what changed](https://github.com/cosong/cleaner-releases/releases)</sub>
