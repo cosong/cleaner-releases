@@ -13,7 +13,7 @@
 
 If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. After installing, Cleaner keeps itself up to date.
 
-## Links
+## More
 
 - [What's new in each version](https://github.com/cosong/cleaner-releases/releases)
 - [Report a problem](https://github.com/cosong/cleaner-releases/issues/new)
