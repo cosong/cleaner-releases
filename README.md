@@ -10,7 +10,7 @@
   <a href="https://github.com/cosong/cleaner-releases/releases/download/v0.4.0/Cleaner_0.4.0_x64-setup.exe">⬇ Download Cleaner 0.4.0</a>
 </h2>
 
-<p align="center">Windows 10 and 11 · 64-bit · 2.3 MB · free</p>
+<p align="center">Windows 10 and 11 · 64-bit · 2.2 MB · free</p>
 
 ## How to install
 
