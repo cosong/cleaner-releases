@@ -13,10 +13,10 @@
 
 ## Download
 
-**Version 0.4.0**
+**Version 0.5.0**
 
-- **[Installer (.exe)](https://github.com/cosong/cleaner-releases/releases/download/v0.4.0/Cleaner_0.4.0_x64-setup.exe)**: recommended.
-- [MSI package (.msi)](https://github.com/cosong/cleaner-releases/releases/download/v0.4.0/Cleaner_0.4.0_x64_en-US.msi): for administrators and managed installs.
+- **[Installer (.exe)](https://github.com/cosong/cleaner-releases/releases/download/v0.5.0/Cleaner_0.5.0_x64-setup.exe)**: recommended.
+- [MSI package (.msi)](https://github.com/cosong/cleaner-releases/releases/download/v0.5.0/Cleaner_0.5.0_x64_en-US.msi): for administrators and managed installs.
 
 If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. After installing, Cleaner keeps itself up to date.
 
